@@ -35,11 +35,11 @@ Local folder names are aligned with canonical `origin` repository names:
 
 | Folder | Remote | Role | Main Outputs |
 |---|---|---|---|
-| `lerobot-humanoid-design` | `Virgileboat/lerobot-humanoid-design` | Mechanical/control co-design (URDF + optimization experiments) | Design vectors, URDF assumptions, feasibility studies |
-| `lerobot-humanoid-hardware` | `Virgileboat/lerobot-humanoid-hardware` | Build documentation, BOM, STL exports, wiring, commissioning tooling | Printable parts, buy-list, assembly/electronics procedures |
-| `lerobot-humanoid-model` | `Virgileboat/lerobot-humanoid-model` | Versioned model assets + Python helpers (`lerobot_humanoid_models`) | MJCF/URDF assets and constants consumed by runtime/identification |
-| `lerobot-humanoid-runtime` | `Virgileboat/lerobot-humanoid-runtime` | Real robot + simulation runtime, calibration, policy execution, LeRobot integration | Deploy scripts, controllers, calibration flow, data acquisition |
-| `lerobot-humanoid-identification` | `Virgileboat/lerobot-humanoid-identification` | MJWarp replay + CMA-ES parameter identification | Identified simulator parameters and run artifacts |
+| `lerobot-humanoid-design` | `huggingface/lerobot-humanoid-design` | Mechanical/control co-design (URDF + optimization experiments) | Design vectors, URDF assumptions, feasibility studies |
+| `lerobot-humanoid-hardware` | `huggingface/lerobot-humanoid-hardware` | Build documentation, BOM, STL exports, wiring, commissioning tooling | Printable parts, buy-list, assembly/electronics procedures |
+| `lerobot-humanoid-model` | `huggingface/lerobot-humanoid-model` | Versioned model assets + Python helpers (`lerobot_humanoid_models`) | MJCF/URDF assets and constants consumed by runtime/identification |
+| `lerobot-humanoid-runtime` | `huggingface/lerobot-humanoid-runtime` | Real robot + simulation runtime, calibration, policy execution, LeRobot integration | Deploy scripts, controllers, calibration flow, data acquisition |
+| `lerobot-humanoid-identification` | `huggingface/lerobot-humanoid-identification` | MJWarp replay + CMA-ES parameter identification | Identified simulator parameters and run artifacts |
 
 ## What Each Repo Is For
 
