@@ -72,6 +72,19 @@ Local folder names are aligned with canonical `origin` repository names:
 
 ## Quick Ops
 
+Clone with every submodule at the latest tip of `main`:
+
+```bash
+git clone --recurse-submodules --remote-submodules https://github.com/huggingface/lerobot-humanoid.git
+```
+
+Pull the latest tip of `main` across all submodules in an existing checkout:
+
+```bash
+git submodule sync --recursive
+git submodule update --init --remote --recursive
+```
+
 Check state of every repo:
 
 ```bash
